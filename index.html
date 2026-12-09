@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topvendas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="Logo da Topvendas">
+
+                <h2 class="logo-h2" style="color: var(--blue)">Top<span>Vendas</span></h2>
+            </a>
+
+            <ul class="nav" id="nav">
+                <!--
+                <li><a href="#">Produtos</a></li>
+                <li><a href="#">Carrinho</a></li>
+                -->
+
+                <!-- Para os fornecedores -->
+                <li><a href="#">Central do Fornecedor</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <div class="actions">
+                <a href="login.html" class="btn btn-entrar">Entrar</a>
+                <a href="cadastro.html" class="btn btn-cadastrar btn-azul">Cadastrar</a>
+            </div>
+
+            <button class="hamburguer" id="btn-menu">☰</button>
+        </div>
+    </header>
+
+
+<!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-texto">
+                <span class="hero-etiqueta">Para você</span>
+
+                <h1 class="hero-titulo">Economize      Renove      <span>seguro</span></h1>
+
+                <p class="hero-descricao">
+                    A forma mais segura, fácil e barata de comprar seus eletrodomésticos.
+                </p>
+
+                <div class="hero-btn">
+                    <a href="#sobre" class="btn btn-contorno"> <span class="material-symbols-outlined">play_arrow</span> Veja Mais</a>
+                    <a href="cadastro.html" class="btn btn-azul"><span class="material-symbols-outlined">shopping_cart</span>Começar agora</a>
+                </div>
+
+                <ul class="hero-vantagens">
+                    <li>
+                        <span class="material-symbols-outlined">delivery_truck_speed</span>
+                        <p>Entrega Rápida</p>
+                    </li>
+                    <li>
+                        <span class="material-symbols-outlined">credit_card</span>
+                        <p>Pagamento seguro e garantido</p>
+                    </li>
+                    <li>
+                        <span class="material-symbols-outlined">verified_user</span>
+                        <p>Curadoria de qualidade</p>
+                    </li>
+                </ul>
+            </div>
+
+            <img 
+                src="/assets/topvcanva.webp"
+                alt="Eletrodomésticos à venda no site"
+                class="hero-imagem"
+            >
+        </div>
+    </section>
+
+    <section class="secao" id="sobre">
+        <div class="container">
+            <!-- Mesmo título usado nas outras seções (com a linha azul embaixo) -->
+            <h2 class="secao-titulo">Sobre a TopVendas</h2>
+
+            <!-- Grid com duas colunas: texto à esquerda, destaques à direita -->
+                <div class="sobre-conteudo">
+                <!-- ========== COLUNA DA ESQUERDA: o texto ========== -->
+                    <div class="sobre-texto">
+                        <p>
+                            A TopVendas é uma plataforma com você em primeiro lugar,
+                            feita para ser intuitiva, rápida e fácil de usar. 
+                            Compre tudo que você precisa para sua casa sem nenhuma 
+                            complicação e ainda economize dinheiro.
+                        </p>
+                    </div>
+
+                    <!-- ========== COLUNA DA DIREITA: 3 destaques ========== -->
+                    <!-- Uma lista, porque são três itens do mesmo tipo -->
+                    <ul class="sobre-destaques">
+                        <li>
+                            <!-- Reaproveitamos o círculo da seção Benefícios -->
+                            <div class="beneficio-circulo"><span class="material-symbols-outlined">flag</span></div>
+                            <div>
+                                <h3>Objetivo</h3>
+                                <p>Facilitar a compra de Eletrodomésticos.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="beneficio-circulo"><span class="material-symbols-outlined">person</span></div>
+                            <div>
+                                <h3>Para quem</h3>
+                                <p>.</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </section>
+
+    <!-- Funcionalidades
+         RFs (Requisitos Funcionais)
+    -->
+        <section class="secao" id="funcionalidades">
+            <div class="container">
+
+                <h2 class="secao-titulo">Funcionalidades</h2>
+
+                <div class="cards">
+
+                    <article class="card">
+                        <span class="material-symbols-outlined card-icone">search</span>
+                        <h3>Catalogo com filtro inteligente</h3>
+                        <p>Ache o que você precisa de forma ainda mais rápida.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="material-symbols-outlined card-icone">bolt</span>
+                        <h3>Checkout Rápido e Cadastro Simplificado</h3>
+                        <p>Comece as suas compras no menor tempo possível.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="material-symbols-outlined card-icone">list_alt</span>
+                        <h3>Wishlist</h3>
+                        <p>Compare preços, especificações e mais de forma simples e rápida.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    <!-- Como funciona -->
+        <section class="secao" id="como-funciona">
+            <div class="container">
+
+                <h2 class="secao-titulo">Como funciona</h2>
+
+
+                <div class="passos">
+                <!-- 1 -->
+                    <div class="passo">
+                        <!-- O círculo com o ícone. O número fica "pendurado" no canto dele -->
+                        <div class="passo-circulo">
+                            <span class="passo-numero">1</span>
+                            <span class="material-symbols-outlined">groups</span>
+                        </div>
+                        <h3>Selecione a Turma</h3>
+                        <p>Escolha a turma e a disciplina que deseja planejar.</p>
+                    </div>
+
+                    <!-- A seta é só enfeite: aria-hidden="true" faz o leitor de tela pular -->
+                    <span class="seta" aria-hidden="true">→</span>
+
+                <!-- 2 -->
+                    <div class="passo">
+                        <div class="passo-circulo">
+                            <span class="passo-numero">2</span>
+                            <span class="material-symbols-outlined">description</span>
+                        </div>
+                        <h3>Defina o Conteúdo</h3>
+                        <p>Informe o tema da aula e os objetivos de aprendizagem.</p>
+                    </div>
+
+                    <span class="seta" aria-hidden="true">→</span>
+
+                <!-- 3 -->
+                    <div class="passo">
+                        <div class="passo-circulo">
+                            <span class="passo-numero">3</span>
+                            <span class="material-symbols-outlined">format_list_bulleted</span>
+                        </div>
+                        <h3>Monte a Metodologia</h3>
+                        <p>Descreva as etapas e estratégias que serão utilizadas na aula.</p>
+                    </div>
+
+                    <span class="seta" aria-hidden="true">→</span>
+
+                <!-- 4 -->
+                    <div class="passo">
+                        <div class="passo-circulo">
+                            <span class="passo-numero">4</span>
+                            <span class="material-symbols-outlined">inventory_2</span>
+                        </div>
+                        <h3>Adicione Recursos</h3>
+                        <p>Liste os materiais e recursos necessários para a aula.</p>
+                    </div>
+
+                    <span class="seta" aria-hidden="true">→</span>
+
+                <!-- 5 -->
+                    <div class="passo">
+                        <div class="passo-circulo">
+                            <span class="passo-numero">5</span>
+                            <span class="material-symbols-outlined">star</span>
+                        </div>
+                        <h3>Configure a Avaliação</h3>
+                        <p>Defina os critérios e instrumentos para avaliar o aprendizado.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    <!-- Benefícios -->
+        <section class="secao" id="beneficios">
+            <div class="container">
+                <h2 class="secao-titulo">Benefícios para você</h2>
+
+            <!-- lista -->
+                <ul class="beneficios">
+                    <li>
+                        <div class="beneficio-circulo"><span class="material-symbols-outlined">dark_mode</span></div>
+                        <h3>Modo Escuro</h3>
+                        <p>Mais conforto visual para planejar suas compras.</p>
+                    </li>
+
+                    <li>
+                        <div class="beneficio-circulo"><span class="material-symbols-outlined">psychology</span></div>
+                        <h3>Mais Praticidade</h3>
+                        <p>Interface prática e intuitiva que facilita a sua vida.</p>
+                    </li>
+
+                    <li>
+                        <div class="beneficio-circulo"><span class="material-symbols-outlined">cloud</span></div>
+                        <h3>Tudo em um Só Lugar</h3>
+                        <p>Sistema centralizado e unificado.</p>
+                    </li>
+
+                    <li>
+                        <div class="beneficio-circulo"><span class="material-symbols-outlined">verified_user</span></div>
+                        <h3>Segurança</h3>
+                        <p>Seus dados e informações protegidos com tecnologia de ponta.</p>
+                    </li>
+                </ul>
+
+<!--
+                <div class="cta">
+                    <div class="cta-icone"><span class="material-symbols-outlined">school</span></div>
+
+                    <div class="cta-texto">
+                        <h2>Comece agora</h2>
+                        <p>Crie sua conta gratuitamente e experimente a TopVendas.</p>
+                    </div>
+
+                    <a href="cadastro.html" class="btn btn-azul">Criar conta gratuita</a>
+                </div>
+            </div>
+        </section>
+-->
+
+    <!-- Contato -->
+        <section class="secao" id="contato">
+            <div class="container">
+                <h2 class="secao-titulo">Contato</h2>
+
+            <!-- Informações à esquerda, formulário à direita -->
+                <div class="contato-conteudo">
+
+                <!-- Info -->
+                    <div class="contato-info">
+                        <h3>Fale com a gente</h3>
+                        <p>Tem uma dúvida ou sugestão? Mande uma mensagem!</p>
+
+                        <ul class="contato-lista">
+                            <li>
+                                <span class="material-symbols-outlined">mail</span>
+                                email.real@topvendas.com.br
+                            </li>
+                            <li>
+                                <span class="material-symbols-outlined">call</span>
+                                (11) 99999-9999
+                            </li>
+                            <li>
+                                <span class="material-symbols-outlined">schedule</span>
+                                Segunda a sexta, das 8h às 17h
+                            </li>
+                        </ul>
+                    </div>
+
+                <!-- Forms -->
+                    <!-- <form> agrupa os campos. O id serve para o JavaScript encontrar o formulário -->
+                    <form class="contato-form" id="form-contato">
+
+                        <!-- O "for" do <label> precisa ser IGUAL ao "id" do campo.
+                             Assim, clicar no texto já coloca o cursor dentro do campo -->
+                        <label for="nome">Nome</label>
+                        <!-- "required" = campo obrigatório. O navegador não deixa enviar vazio -->
+                        <input type="text" id="nome" placeholder="Seu nome" required>
+
+                        <label for="email">E-mail</label>
+                        <!-- type="email" faz o navegador conferir se tem @ e formato de e-mail -->
+                        <input type="email" id="email" placeholder="seu@email.com" required>
+
+                        <label for="mensagem">Mensagem</label>
+                        <!-- <textarea> é um campo de texto com várias linhas -->
+                        <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+
+                        <!-- type="submit" = este botão ENVIA o formulário.
+                             Reaproveitamos as classes de botão do Hero -->
+                        <button type="submit" class="btn btn-primario btn-grande">Enviar mensagem</button>
+
+                        <!-- Parágrafo vazio: o JavaScript escreve aqui o aviso de "mensagem enviada" -->
+                        <p class="form-aviso" id="form-aviso"></p>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!-- Rodapé -->
+    <footer class="footer">
+        <div class="container footer-colunas">
+
+        <!-- Coluna 1: logo e descrição -->
+            <div class="footer-sobre">
+                <a href="#inicio" class="footer-logo">
+                    <img src="./assets/logo.png" alt="Logo do Eduplan">
+                    <span>TopVendas</span>
+                </a>
+                <p>Plataforma completa para planejamento pedagógico e gestão de turmas.</p>
+            </div>
+
+        <!-- Coluna 2: links para as seções desta página. -->
+            <div>
+                <h3>Navegação</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#funcionalidades">Recursos</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+
+        <!-- Coluna 3: páginas que ainda não existem (por isso href="#") -->
+            <div>
+                <h3>Suporte</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Central de Ajuda</a></li>
+                    <li><a href="#contato">Fale Conosco</a></li>
+                    <li><a href="#">Tutoriais</a></li>
+                    <li><a href="#">Termos de Uso</a></li>
+                    <li><a href="#">Privacidade</a></li>
+                </ul>
+            </div>
+
+        <!-- Coluna 4: contato.
+              <address> é a tag semântica para informações de contato -->
+            <address class="footer-contato">
+                <h3>Contato</h3>
+
+            <!-- "mailto:" abre o programa de e-mail; "tel:" liga no celular -->
+                <a href="mailto:email.real@topvendas.com.br">
+                    <span class="material-symbols-outlined">mail</span>
+                    email.real@topvendas.com.br
+                </a>
+                <a href="tel:+5511999999999">
+                    <span class="material-symbols-outlined">call</span>
+                    (11) 99999-9999
+                </a>
+
+            <!-- Redes sociais -->
+                <div class="footer-redes">
+                    <a href="#" id="face">Facebook</a>
+                    <a href="#" id="insta">Instagram</a>
+                    <a href="#" id="tube">YouTube</a>
+                </div>
+            </address>
+        </div>
+
+    <!-- copyright -->
+        <div class="footer-copyright">
+            <p>© <span id="ano"></span> TopVendas. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
