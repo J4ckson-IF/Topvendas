@@ -39,6 +39,12 @@
     white-space: nowrap;
     flex-shrink: 0; /* O ícone nunca encolhe dentro de um flex */
     margin-right: 4px;
+
+    transition: transform .2s ease;
+}
+
+.material-symbols-outlined:hover {
+    transform: scale(1.2);
 }
 
 body {
@@ -837,6 +843,10 @@ section {
 .footer-contato a:hover {
     font-size: 15px;
     font-weight: 600;
+
+    .material-symbols-outlined {
+        transform: scale(1.17);
+    }
 }
 
 /* E-mail e telefone: ícone e texto lado a lado */
