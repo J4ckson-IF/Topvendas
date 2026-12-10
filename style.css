@@ -442,7 +442,7 @@ section {
     text-align: center;
     font-size: 34px;
     font-weight: 600;
-    margin-bottom: 20px;
+    margin-bottom: 40px;
     text-transform: uppercase;
 }
 
@@ -943,6 +943,8 @@ section {
     color: var(--texto-secundario);
     margin-bottom: 16px; /* Espaço entre um parágrafo e outro */
     text-align: center;
+
+    word-break: keep-all;
 }
 
 /* <strong> = texto em negrito. Aqui também deixamos na cor do título */
@@ -1249,12 +1251,18 @@ section {
     border-radius: 8px;
     background-color: var(--cor-fundo);
     width: 100%;
+    transition: transform .2s ease;
 }
 
 .acesso-form input:focus,
 .acesso-form select:focus {
     outline: 2px solid var(--azul-escuro);
     border-color: transparent;
+}
+
+.acesso-form input:hover,
+.acesso-form select:hover {
+    transform: scale(1.07);
 }
 
 /* Linha "Lembrar de mim" + "Esqueci minha senha" */
@@ -1274,12 +1282,14 @@ section {
     font-weight: 600;
     text-decoration: none;
     font-size: 14px;
+    transition: transform .2s ease;
 }
 
 .acesso-opcoes a:hover,
 .acesso-trocar a:hover,
 .checkbox a:hover {
     text-decoration: underline;
+    transform: scale(1.07);
 }
 
 /* Checkbox e texto lado a lado */
@@ -1296,6 +1306,10 @@ section {
     width: 18px;
     height: 18px;
     accent-color: var(--azul-escuro); /* Cor da caixinha quando marcada */
+}
+
+#lembrar:hover {
+    transform: scale(1);
 }
 
 .acesso-form button[type="submit"] {
