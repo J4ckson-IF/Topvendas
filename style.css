@@ -1120,23 +1120,28 @@ section {
    LOGIN E CADASTRO (NOVO) — usado em login.html e cadastro.html
    ===================================================================== */
 
+.pagina-acesso {
+    background-color: var(--azul);
+}
+
+
 /* A tela é dividida em 2 colunas iguais e ocupa, no mínimo, a altura toda da janela.
    100vh = 100% da altura da tela ("vh" = viewport height) */
 .acesso {
 /*    display: grid;
     grid-template-columns: 1fr 1fr; */
     min-height: 100vh;
+    background-color: transparent;
 }
 
-/* ---------- Painel azul da esquerda ---------- */
+/* ---------- Painel azul da esquerda ----------
 
 .acesso-painel {
-    background-color: var(--azul-escuro);
     color: #FFF;
     padding: 48px;
 
-    /* Flexbox em coluna: logo, título, texto e lista um embaixo do outro,
-       centralizados na vertical */
+     Flexbox em coluna: logo, título, texto e lista um embaixo do outro,
+       centralizados na vertical 
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -1184,10 +1189,11 @@ section {
     margin-bottom: 14px;
 }
 
+*/
+
 /* ---------- Área do formulário (direita) ---------- */
 
 .acesso-conteudo {
-    background-color: var(--fundo-suave);
     padding: 80px 24px 40px; /* Mais espaço em cima, para o link "Voltar" não encostar no cartão */
 
     /* Centraliza o cartão do formulário no meio da área */
@@ -1200,6 +1206,7 @@ section {
 
 /* "Voltar ao início" preso no canto de cima, à esquerda */
 .acesso-voltar {
+    background-color: var(--fundo-suave);
     position: absolute;
     top: 24px;
     left: 24px;
@@ -1209,6 +1216,8 @@ section {
     font-size: 14px;
     color: var(--texto-secundario);
     text-decoration: none;
+    border-radius: 20px;
+    padding: 4px 15px;
 }
 
 .acesso-voltar:hover {
@@ -1217,9 +1226,9 @@ section {
 
 /* O cartão branco com o formulário */
 .acesso-card {
+    background-color: var(--fundo-suave);
     width: 100%;
     max-width: 420px; /* Não fica largo demais em telas grandes */
-    background-color: var(--cor-fundo);
     border: 1px solid var(--cor-borda);
     border-radius: 16px;
     padding: 40px 32px;
