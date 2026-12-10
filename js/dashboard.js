@@ -1,5 +1,5 @@
 // =========================================================
-// DASHBOARD.JS — Tela inicial do professor logado
+// DASHBOARD.JS — Tela inicial da pessoa logada
 // (usado em dashboard.html)
 // =========================================================
 
@@ -10,7 +10,6 @@
 const campoNome = document.querySelector("#nome-usuario");
 const campoNomeTopo = document.querySelector("#nome-topo");
 const campoEmail = document.querySelector("#email-usuario");
-const campoNivel = document.querySelector("#nivel-usuario");
 const botaoSair = document.querySelector("#btn-sair");
 
 
@@ -18,7 +17,7 @@ const botaoSair = document.querySelector("#btn-sair");
 // 2. CARREGAR OS DADOS DE QUEM ESTÁ LOGADO
 // Esta função faz duas coisas:
 //   - PROTEGE a página: se ninguém estiver logado, manda para o login;
-//   - MOSTRA o nome, o e-mail e o nível do professor.
+//   - MOSTRA o nome e o e-mail da pessoa logada.
 // ---------------------------------------------------------
 async function carregarDashboard() {
 
@@ -36,13 +35,11 @@ async function carregarDashboard() {
     // 2.3 Pega os dados que salvamos no cadastro (options.data).
     //     Eles ficam guardados em "user_metadata".
     const nome = usuario.user_metadata.nome;
-    const nivel = usuario.user_metadata.nivel;
 
     // 2.4 Escreve os dados na tela
     campoNome.textContent = nome;
     campoNomeTopo.textContent = nome;
     campoEmail.textContent = usuario.email;
-    campoNivel.textContent = nivel;
 
     // 2.5 Só agora mostramos a página (ela começa escondida no CSS).
     //     Isso evita que alguém veja o dashboard "piscar" antes de ser

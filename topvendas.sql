@@ -5,6 +5,7 @@
 -- Hevelyn Souza
 -- Ana Clara Parrião
 
+-- Cria o banco e seleciona o contexto em que as tabelas serão criadas.
 CREATE DATABASE IF NOT EXISTS topvendas;
 
 USE topvendas;
@@ -22,6 +23,7 @@ DROP TABLE IF EXISTS clientes;
 -- Reativa a verificação
 SET FOREIGN_KEY_CHECKS = 1;
 
+-- Clientes podem aparecer associados às vendas e às avaliações.
 CREATE TABLE clientes(
 	idCliente INT AUTO_INCREMENT PRIMARY KEY,
     
@@ -31,6 +33,7 @@ CREATE TABLE clientes(
     cpf VARCHAR(11) NOT NULL UNIQUE
 );
 
+-- Cada registro descreve um produto disponível no catálogo/estoque.
 CREATE TABLE produtos(
 	idProduto INT AUTO_INCREMENT PRIMARY KEY,
     
@@ -48,6 +51,7 @@ CREATE TABLE produtos(
     cnpj_fornecedor VARCHAR(14) NOT NULL UNIQUE	
 );
 
+-- Uma venda guarda o cliente (quando conhecido) e os dados do pagamento.
 CREATE TABLE vendas(
 	idVenda INT AUTO_INCREMENT PRIMARY KEY,
     
@@ -71,6 +75,7 @@ CREATE TABLE vendas(
         -- Se um cliente for deletado, a FK é setada para nulo
 );
 
+-- Tabela de ligação: uma venda pode conter produtos e um produto pode estar em várias vendas.
 CREATE TABLE produto_venda(
 	idProduto INT NOT NULL,
     
@@ -87,6 +92,7 @@ CREATE TABLE produto_venda(
 		ON DELETE CASCADE
 );
 
+-- Avaliações associadas a uma venda; os vínculos são preservados conforme as regras abaixo.
 CREATE TABLE comentarios(
 	idComentario INT AUTO_INCREMENT PRIMARY KEY,
 	

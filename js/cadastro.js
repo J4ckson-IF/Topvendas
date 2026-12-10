@@ -42,7 +42,6 @@ formCadastro.addEventListener("submit", async function (evento) {
     //     .trim() tira espaços sobrando no começo e no fim
     const nome = document.querySelector("#nome").value.trim();
     const email = document.querySelector("#email").value.trim();
-    const nivel = document.querySelector("#nivel").value;
     const senha = document.querySelector("#senha").value;
     const confirmarSenha = document.querySelector("#confirmar-senha").value;
 
@@ -61,7 +60,7 @@ formCadastro.addEventListener("submit", async function (evento) {
 
     // 3.5 PEDE AO SUPABASE PARA CRIAR A CONTA.
     //     - email e password: usados no login
-    //     - options.data: informações extras do usuário (nome e nível).
+    //     - options.data: informações extras do usuário (nome).
     //       O Supabase guarda isso junto com a conta.
     //     "await" = espera a resposta chegar antes de continuar.
     //     A resposta tem duas partes: "data" (deu certo) e "error" (deu errado).
@@ -70,8 +69,7 @@ formCadastro.addEventListener("submit", async function (evento) {
         password: senha,
         options: {
             data: {
-                nome: nome,
-                nivel: nivel
+                nome: nome
             }
         }
     });

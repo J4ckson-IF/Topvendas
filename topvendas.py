@@ -2,6 +2,7 @@
 #                                   Classes
 # =================================================================================
 
+# Cada classe representa uma entidade do sistema e guarda seus dados em atributos.
 class Cliente:
     def __init__(self, id_cliente, nome, endereco, cpf, cep):
         self.id_cliente = id_cliente
@@ -10,6 +11,7 @@ class Cliente:
         self.cpf = cpf
         self.cep = cep
 
+# Fornecedor contém os dados de quem disponibiliza os produtos.
 class Fornecedor:
     def __init__(self, id_fornecedor, nome, endereco, contato, cnpj):
         self.id_fornecedor = id_fornecedor
@@ -18,6 +20,7 @@ class Fornecedor:
         self.contato = contato
         self.cnpj = cnpj
 
+# Produto representa um item do catálogo e mantém uma referência ao fornecedor.
 class Produto:
     def __init__(self, id_produto, nome, desc, lote, qntd, fornecedor):
         self.id_produto = id_produto
@@ -29,6 +32,7 @@ class Produto:
         # Relacionamentos
         self.fornecedor = fornecedor
 
+# Compra relaciona o cliente ao produto comprado e registra data, quantidade e valor.
 class Compra:
     def __init__(self, id_compra, data,  qtde, valor, produto, cliente):
         self.id_compra = id_compra
@@ -40,6 +44,7 @@ class Compra:
         self.produto = produto
         self.cliente = cliente
     
+    # Exibe no terminal os dados da compra e das entidades relacionadas.
     def show_info(self):
         print("== Informações da Compra ==")
         print(f"Produto: {self.produto.nome}")
@@ -51,6 +56,7 @@ class Compra:
         print(f"Cliente: {self.cliente.nome}")
 
 # =================================================================================
+# Os objetos abaixo são dados de exemplo para demonstrar os relacionamentos.
 #                                Criação dos Objetos
 # =================================================================================
 
